@@ -1,0 +1,342 @@
+  .colorprimary {
+    background: #ef4545;
+  }
+  .textmain {
+    background: rgba(0, 0, 0, 0.2);
+  }
+  .textsub {
+    background: #686868;
+  }
+  .bgcard {
+    background: #f0f0f0;
+  }
+  .bgmain {
+    background: #f8f9fa;
+  }
+  .colorwhite {
+    background: #ffffff;
+  }
+  .timetablebgmint {
+    background: #d7f5ea;
+  }
+  .timetablebgsky {
+    background: #d4ecff;
+  }
+  .timetablebgpink {
+    background: #ffe8e8;
+  }
+  .timetablebgyellow {
+    background: #fdf8c1;
+  }
+  .Title {
+    font-size: 20px;    
+    font-weight: 350;
+    letter-spacing: -0.3%;
+    line-height: 62px;
+  }
+  .TitleSub {
+    font-size: 20px;
+    font-family: Zen Dots, sans-serif;
+    font-weight: 400;
+    letter-spacing: -0.3%;
+    color: #686868;
+  }
+  .Menu {
+    font-size: 20px;
+    font-family: Roboto, sans-serif;
+    font-weight: 400;
+    letter-spacing: -0.3%;
+    
+  }
+
+
+
+
+  .zen-dots-regular {
+  font-family: "Zen Dots", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+  .navbar-nav{
+    gap:175px;
+
+  }
+  .ContentTitle {
+    font-size: 16px;
+    font-family: IBM Plex Serif, sans-serif;
+    font-weight: 700;    
+  }
+  .ContentSub {
+    font-size: 13px;
+    font-family: IBM Plex Serif, sans-serif;
+    font-weight: 400;
+  }
+  .Caption {
+    font-size: 9px;
+    font-family: IBM Plex Serif, sans-serif;
+    font-weight: 700;
+  }
+  .main {
+    font-size: 18px;
+    font-family: Roboto, sans-serif;
+    font-weight: 700;
+  }
+  .info {
+    font-size: 25px;
+    font-family: Roboto, sans-serif;
+    font-weight: 700;
+  }
+.sub {
+  /* 영어(Roboto)가 먼저 오도록 설정 */
+  font-family: 'Roboto', 'IBM Plex Serif', sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0.04em !important;
+  color: #000 
+}
+.sub li {
+  margin-bottom: 10px;
+}
+  .SubDetail {
+    font-size: 14px;
+    font-family: Roboto, sans-serif;
+    font-weight: 500;
+
+  }
+  .line{
+    height: 3px;
+    background-color: white;
+    width:500px;
+  }
+  .ptgap{
+    padding-top: 220px;
+  }
+
+  .Title {
+  font-family: 'Zen Dots', sans-serif;
+  font-weight: 400; /* Regular */
+  font-size: 35px;
+  line-height: 62px; /* 픽셀 단위로 입력 */
+  letter-spacing: 0.03em; /* 3% 자간을 em으로 변환 */
+}
+
+  #main-container {
+    padding-top: 192px 
+  }
+
+
+  /* 범례(Legend) 스타일 */
+  .legend-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: bold;
+  }
+  .color-dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+  }
+
+  /* 테이블 스타일 */
+  .table-schedule {
+    border-collapse: separate !important;
+    border-spacing: 10px !important;
+    border: none !important;
+  }
+  
+  .table-schedule td, .table-schedule th {
+    border: none !important; /* 외곽선 제거 */
+    border-radius: 8px !important;
+    width: 152px;
+    height: 76px;
+    vertical-align: middle;
+  }
+
+  .table-custom {
+    border-collapse: separate !important; /* 테두리를 분리함 */
+    border-spacing: 10px !important;      /* 박스 사이의 간격 (px값 조절 가능) */
+    border: none !important;              /* 전체 테두리 제거 */
+  }
+
+  .table-custom td, .table-custom th {
+    border: 1px solid #dee2e6 !important; /* 각 박스마다 개별 테두리 */
+    border-radius: 8px;                   /* 박스 모서리 둥글게 */
+    vertical-align: middle;
+  }
+
+
+
+/* 범례의 동그라미 (이건 건드리지 마세요) */
+.color-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+}
+
+/* 새로운 시간표 스타일 (강제 네모 처리) */
+.custom-schedule {
+  border-collapse: separate !important;
+  border-spacing: 10px !important;
+  margin: 0 !important;
+}
+
+.custom-schedule td, 
+.custom-schedule th {
+  border: none !important;
+  border-radius: 0 !important; /* 모서리 반경을 확실히 0으로 */
+  -webkit-border-radius: 0 !important;
+  width: 152px !important;
+  height: 76px !important;
+  vertical-align: middle !important;
+  padding: 0 !important;
+  /* 아래 두 줄이 브라우저 기본 스타일을 완전히 끕니다 */
+  background-clip: padding-box !important;
+}
+
+/* 폰트 적용 */
+.custom-schedule td, 
+.custom-schedule th {
+  font-family: 'IBM Plex Serif', sans-serif !important;
+  color: #3B3B3B;
+}
+
+/* 수업 내용 (400) */
+.custom-schedule td {
+  color: #3B3B3B;
+  font-size: 13px !important;
+  font-weight: 650 !important;
+}
+
+/* 강사 이름 (small 태그 강제 700) */
+.custom-schedule td small {
+  color: #686868;
+  font-size: 9px !important;
+  font-weight: 700 !important;
+  display: block;
+  margin-top: 4px;
+}
+
+/* 헤더 & 첫 번째 열 (700) */
+.custom-schedule thead th,
+.custom-schedule tbody td:first-child {
+  font-weight: 700 !important;
+  font-size: 14px !important;
+}
+
+/* 시간 열(첫 번째 열)에 배경색 적용 */
+.custom-schedule tbody td:first-child {
+  background-color: #f0f0f0 !important; /* 헤더와 같은 색상 */
+  color: #333; /* 글자색 */
+  border-right: 2px solid #fff; /* 필요시 경계선 추가 */
+}
+
+.legend-item{
+  color:#3B3B3B;
+}
+
+/* 전체 컨테이너 */
+.membership-container {
+    display: flex;
+    justify-content: center;
+    padding-top: 192px;
+}
+
+.membership-card {
+    box-sizing: border-box !important;
+    width: 940px !important;
+    height: 371px !important;
+    background-color: #ef4545;
+    
+    display: flex;
+    align-items: center;        /* 일단 세로 중앙으로 배치 */
+    justify-content: center;    /* 가로 중앙으로 배치 */
+    
+    padding: 0 80px;
+    gap: 80px;
+    
+    /* 여기서 살짝만 아래로 내립니다. */
+    padding-top: 20px; 
+}
+
+/* Membership 흰색 박스 */
+.membership-label {
+    background-color: #ffffff;
+    color: #ef4545;
+    padding: 20px 40px;
+    font-weight: 500;
+    font-size: 32px;
+    white-space: nowrap;
+}
+
+.membership-options {
+    flex-grow: 1;
+    color: #ffffff;
+    font-weight: 600;
+    width: 450px;
+    
+    /* 이 값을 키울수록 오른쪽 리스트 뭉치가 아래로 내려갑니다 */
+    padding-top: 45px; 
+}
+
+/* 각 항목 행 */
+.option-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+    font-size: 18px;
+}
+
+/* 중간 구분 선 */
+.divider {
+    flex-grow: 1;
+    height: 1.5px;
+    background-color: #ffffff;
+    margin: 0 20px;
+}
+
+
+.gallery-wrapper {
+    display: flex;
+    justify-content: center; /* 사진들을 화면 중앙에 배치 */
+    align-items: center;
+    gap: 25px;               /* 사진 사이 간격 */
+    width: 100%;
+    overflow-x: hidden;      /* 슬라이드 제거 */
+    flex-wrap: nowrap;       /* 핵심: 무조건 한 줄로 정렬 (줄바꿈 금지) */
+}
+
+.img-item {
+    flex-shrink: 0;          /* 사진이 찌그러지지 않게 크기 유지 */
+}
+
+.img-item img {
+    width: 450px;            /* 원하시는 크기 유지 */
+    height: 300px;           /* 원하시는 크기 유지 */
+    object-fit: cover;
+    display: block;
+}
+
+
+/* 1. 모든 요소의 크기 계산 방식을 초기화 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. 페이지 전체 가로 스크롤 방지 */
+body {
+    overflow-x: hidden;
+}
+
